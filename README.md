@@ -1,6 +1,6 @@
 # Gomnee plugins
 
-The Gomnee plugin for Claude and ChatGPT: journey skills plus the connection to the Gomnee MCP server at `https://app.gomnee.com/mcp`.
+The Gomnee plugin for Claude, Codex and ChatGPT. It provides skills and a connection to the Gomnee MCP server at `https://app.gomnee.com/mcp`.
 
 This repository holds exactly what ships. The Gomnee product and its MCP server live elsewhere, and skills are drafted elsewhere before they are promoted here.
 
@@ -17,15 +17,15 @@ The first Gomnee request opens the Gomnee sign-in and consent page. What the plu
 
 | Path | What it is |
 | --- | --- |
-| `plugins/gomnee/` | The plugin: skills, shared references, the Claude manifest (`.claude-plugin/plugin.json`, `.mcp.json`) and the portable manifest used for ChatGPT (`plugin.json`, `mcp.json`) |
+| `plugins/gomnee/` | Shared skills and references, Claude configuration (`.claude-plugin/plugin.json`, `.mcp.json`) and portable configuration (`plugin.json`, `mcp.json`) used by the Codex Git install |
 | `plugins/gomnee/assets/icon.png` | The listing icon for both hosts |
-| `.claude-plugin/marketplace.json` | The Claude marketplace entry that points at the plugin |
+| `.claude-plugin/marketplace.json` | The Git marketplace entry used by Claude and Codex |
 | `scripts/package.py` | Builds the ChatGPT archive from `plugins/gomnee/` |
 | `listing/` | Drafted directory listing data and the reviewer account checklist. Nothing here is submitted |
 | `contract/gomnee-server.json` | A copy of the server's contract: the tool names it can register and the Article house targets |
 | `scripts/test_*.py` | Checks for the archive, this repository's layout and the skill text against the server contract |
 
-The skills and references are one source for both hosts. Only the manifests differ.
+Claude, Codex and hosted ChatGPT share the same skills and references. Codex discovers OAuth from the Gomnee server. The hosted ChatGPT archive adds the OAuth client metadata declaration to `mcp.json` during packaging.
 
 ## Build and check
 

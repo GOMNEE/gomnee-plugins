@@ -144,8 +144,7 @@ def collect_source(plugin_root):
     missing_listing = check_listing(manifest["extensions"]["com.openai"], files)
     connector = json.loads(files["mcp.json"])
     require(connector == {"$schema": MCP_SCHEMA, "mcpServers": {"gomnee": {
-        "type": "streamable-http", "url": MCP_URL,
-        "extensions": {"com.openai": {"auth": MCP_AUTH}}}}},
+        "type": "streamable-http", "url": MCP_URL}}},
             "Portable MCP must contain only the public HTTPS endpoint and transport")
 
     skills = sorted((root / "skills").iterdir())
@@ -202,6 +201,10 @@ def validate_official_schemas(files, schema_directory):
 
 def build_archive(plugin_root, output, schema_directory=None):
     files, manifest, missing_listing = collect_source(plugin_root)
+    # Codex discovers OAuth from the server. The hosted ChatGPT package declares it.
+    connector = json.loads(files["mcp.json"])
+    connector["mcpServers"]["gomnee"]["extensions"] = {"com.openai": {"auth": MCP_AUTH}}
+    files["mcp.json"] = (json.dumps(connector, indent=2) + "\n").encode("utf-8")
     schemas = validate_official_schemas(files, schema_directory) if schema_directory else []
     output = Path(output).resolve()
     require(not output.is_relative_to(Path(plugin_root).resolve()),

@@ -43,7 +43,15 @@ class PortablePluginPackageTests(unittest.TestCase):
             self.assertNotIn(".env.production", paths)
             self.assertNotIn("product.ts", paths)
             for name in paths:
-                self.assertEqual(archive.read(name), (self.source / name).read_bytes())
+                if name != "mcp.json":
+                    self.assertEqual(archive.read(name), (self.source / name).read_bytes())
+            connector = json.loads((self.source / "mcp.json").read_text())
+            server = connector["mcpServers"]["gomnee"]
+            self.assertEqual(set(server), {"type", "url"})
+            server["extensions"] = {"com.openai": {"auth": {
+                "type": "oauth", "client": {"mode": "cimd"},
+            }}}
+            self.assertEqual(json.loads(archive.read("mcp.json")), connector)
         self.assertEqual(first["schemas"], [])
         self.assertEqual(first["missingForReview"], ["supportURL"])
         self.assertFalse(first["hostQualified"])
@@ -82,9 +90,12 @@ class PortablePluginPackageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "square PNG"):
             collect_source(self.source)
 
-    def test_rejects_client_credentials_in_the_hosted_connection(self):
-        self.mutate_json("mcp.json", lambda value: value["mcpServers"]["gomnee"]["extensions"][
-            "com.openai"]["auth"]["client"].update({"clientId": "static-client"}))
+    def test_rejects_hosted_oauth_extensions_in_the_git_package(self):
+        self.mutate_json("mcp.json", lambda value: value["mcpServers"]["gomnee"].update({
+            "extensions": {"com.openai": {"auth": {
+                "type": "oauth", "client": {"mode": "cimd"},
+            }}},
+        }))
         with self.assertRaisesRegex(ValueError, "only the public HTTPS endpoint"):
             collect_source(self.source)
 
