@@ -53,7 +53,7 @@ class PortablePluginPackageTests(unittest.TestCase):
             }}}
             self.assertEqual(json.loads(archive.read("mcp.json")), connector)
         self.assertEqual(first["schemas"], [])
-        self.assertEqual(first["missingForReview"], ["supportURL"])
+        self.assertEqual(first["missingForReview"], [])
         self.assertFalse(first["hostQualified"])
         self.assertFalse(first["published"])
 
