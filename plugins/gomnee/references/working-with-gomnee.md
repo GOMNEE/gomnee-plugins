@@ -22,6 +22,15 @@ Use `gomnee_list_workspaces` when the workspace is unknown. Match the name the p
 
 Read what the next decision needs. Do not load every surface of the workspace first.
 
+## A tool's usage notes
+
+A tool's description is short. Its full notes say which forms its input takes, what each result state means, its limits and how to recover from a refusal. Read them with `gomnee_guide`, passing the tool's name:
+
+- before the first submit, paid, approval or publishing call of a kind in a session;
+- after a refusal you cannot resolve from its message.
+
+For a tool that takes a whole document, such as a brief or a Strategy change, the notes also return the document's full schema.
+
 ## Propose
 
 Every change to Strategy, the plan, a brief or a draft is a proposal.
