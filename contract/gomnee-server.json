@@ -37,6 +37,7 @@
     "gomnee_get_website_network",
     "gomnee_get_website_network_activity",
     "gomnee_get_workspace_visibility",
+    "gomnee_guide",
     "gomnee_host_image",
     "gomnee_inspect_brand_artwork",
     "gomnee_inspect_research_citations",
