@@ -1,0 +1,20 @@
+{
+  "name": "gomnee",
+  "interface": {
+    "displayName": "Gomnee"
+  },
+  "plugins": [
+    {
+      "name": "gomnee",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gomnee-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business & Operations"
+    }
+  ]
+}

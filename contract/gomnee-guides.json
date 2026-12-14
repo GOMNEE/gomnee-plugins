@@ -1,6 +1,6 @@
 {
   "schemaVersion": "gomnee_guides_v1",
-  "pluginVersion": "0.2.8",
+  "pluginVersion": "0.2.9",
   "guides": [
     {
       "name": "article",

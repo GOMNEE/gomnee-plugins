@@ -39,6 +39,8 @@ class PortablePluginPackageTests(unittest.TestCase):
             self.assertNotIn("README.md", paths)
             self.assertNotIn(".mcp.json", paths)
             self.assertNotIn(".claude-plugin/plugin.json", paths)
+            self.assertNotIn(".codex-plugin/plugin.json", paths)
+            self.assertNotIn(".agents/plugins/marketplace.json", paths)
             self.assertNotIn(".beads/issues.jsonl", paths)
             self.assertNotIn(".env.production", paths)
             self.assertNotIn("product.ts", paths)
