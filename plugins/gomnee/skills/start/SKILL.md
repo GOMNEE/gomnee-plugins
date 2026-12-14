@@ -83,7 +83,8 @@ The person must be present. This is a conversation.
    | A planned item, a brief, a draft or a review is waiting | `article` |
    | A question about the site itself | `audit` |
    | A campaign page | `campaign` |
-   | Gomnee behaved wrongly | `feedback` |
+   | Standalone Instagram or YouTube work, uploaded media or a Social delivery | `social` |
+| Gomnee behaved wrongly | `feedback` |
 
 Give the reason for the step: the reader's need, the saved evidence or the unfinished review. Empty Search Console data does not show that nobody wants a topic. Similar topics alone do not show that two pages compete.
 
