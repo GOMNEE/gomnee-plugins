@@ -20,3 +20,17 @@ jobs:
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Build the archive
         run: python3 scripts/package.py --output dist/gomnee.zip --receipt dist/gomnee.receipt.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned clients for plugin checks
+        run: |
+          npm install --prefix "$RUNNER_TEMP/plugin-clients" --no-audit --no-fund --no-save \
+            @openai/codex@0.177.4 @anthropic-ai/claude-code@2.1.330
+          echo "$RUNNER_TEMP/plugin-clients/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Validate the Claude marketplace and plugin
+        run: |
+          claude plugin validate .claude-plugin/marketplace.json
+          claude plugin validate ./plugins/gomnee --profile directory
+      - name: Verify the full tool catalog inside Codex
+        run: python3 scripts/check_codex_tools.py

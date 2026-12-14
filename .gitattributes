@@ -1,0 +1,6 @@
+# Hide identical copies in reviews and keep the Codex manifests visible.
+plugins/gomnee-codex/skills/** linguist-generated=true
+plugins/gomnee-codex/references/** linguist-generated=true
+plugins/gomnee-codex/assets/** linguist-generated=true
+plugins/gomnee-codex/LICENSE linguist-generated=true
+plugins/gomnee-codex/THIRD_PARTY_NOTICES.md linguist-generated=true
