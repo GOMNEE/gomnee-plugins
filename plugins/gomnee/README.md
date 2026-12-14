@@ -1,6 +1,6 @@
 # Gomnee
 
-Gomnee turns a company's business context, strategy, website evidence and Google Search Console data into planned, reviewed content. This plugin connects your assistant to your Gomnee workspaces and adds eight skills that guide the work from a first strategy to a reviewed article.
+Gomnee turns a company's business context, strategy, website evidence and Google Search Console data into planned, reviewed content. This plugin connects your assistant to your Gomnee workspaces and adds nine skills that guide the work from a first strategy to a reviewed article.
 
 Your assistant does the thinking and writes proposals. Gomnee keeps the accepted state and records every decision. Nothing is approved or published unless you decide it, or your own approval settings do.
 
@@ -20,6 +20,7 @@ Your assistant does the thinking and writes proposals. Gomnee keeps the accepted
 | `article` | Takes a planned item through brief, draft, images and review, and edits existing articles. |
 | `audit` | Audits a website for Gomnee readiness and SEO health, with evidence for every finding. |
 | `campaign` | Builds a campaign page in your own repository and previews and publishes it through Gomnee hosting, where hosting is switched on. |
+| `social` | Finds uploads and standalone drafts, reviews Instagram and YouTube posts and checks confirmed deliveries. |
 | `feedback` | Writes up a problem or a missing capability in Gomnee for you to email to `support@gomnee.com`. |
 
 The usual order is start, strategy, research, plan, article. Ask in your own words, for example "Where do I begin with Gomnee?", "Research keywords for these questions" or "Write the next planned article".
