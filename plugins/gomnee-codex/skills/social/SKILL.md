@@ -25,7 +25,11 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first. Use t
 
 Read the exact saved revision with `gomnee_review_social_draft`. For scheduling include a future instant with an explicit offset and a named time zone. Show the owner the account, format, media order, text, settings, cover and returned local date and time. Check that the time is still in the future. If the review changed or expired, review again.
 
-Only after the owner confirms this exact action, pass the unchanged scheduleRequest and postId to `gomnee_schedule_social_post` with confirm true. Keep the deliveryId and postId. A scheduled receipt means the post is waiting. A lost response permits an identical replay only. Never create a new command to find out whether the first one worked.
+When an interactive review appears, let the owner decide on the card. They can connect a Social viewer, inspect both carousel slides or play the private YouTube video, and choose **Approve & schedule**. An open card, a connected viewer and media playback never imply consent. If they request changes, save the agreed edits and show a new review. Never ask them to paste a connection code or private playback link into chat.
+
+After a card decision, read the saved status. Never schedule again from chat. Check the draft without a proposed time and read the matching receipt. If the result is unclear, stop and check the Queue. A host refusal ends that attempt. A scheduled receipt means the post is waiting.
+
+Without an interactive review, use the signed-in reviewUrl and show the exact proposal. Only after explicit confirmation in chat pass the unchanged scheduleRequest and postId to `gomnee_schedule_social_post` with confirm true. Keep the deliveryId and postId. After a lost response check for an existing delivery first. Only the identical approved request can be retried if the first one was never accepted.
 
 ## Recover a delivery in a fresh conversation
 
