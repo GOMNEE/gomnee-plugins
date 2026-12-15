@@ -21,6 +21,8 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first.
 
 ## Find the entry point
 
+For a saved Article, match the title and workspace with `gomnee_list_articles` if needed. Read the exact revision with `gomnee_read_article` and its checks with `gomnee_get_quality_report`. Return the first blocking finding with its location and fix. After an edit, verify the saved revision before asking for review. Approval and publication each require their own decision.
+
 | Request and saved state | Start at |
 | --- | --- |
 | A planned item with no Article | Prepare (step 2), then Brief |

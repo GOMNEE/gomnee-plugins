@@ -17,7 +17,17 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first.
 
 For a Social request, including a pasted post link, use [Social](../social/SKILL.md) immediately. Resolve the workspace only if unknown. Start with the requested account, file, draft or schedule. Skip the orientation steps below. No website, Search Console, Strategy or Article is required.
 
-For another named task go directly to the relevant skill. Only use the following orientation steps for a general workspace review or business planning.
+For another named task, use the matching read first when the server offers it. A saved ID or a pasted link can skip discovery. Match its workspace before reading it.
+
+| The person wants to resume | First useful read | What to report |
+| --- | --- | --- |
+| An [Article](../article/SKILL.md) | `gomnee_list_articles` then `gomnee_read_article` | Exact revision, decision and next blocking check |
+| [Research](../research/SKILL.md) | `gomnee_list_saved_research` or `gomnee_status_research_collection` | Evidence date, remaining gap and any existing collection |
+| A hosted site | `gomnee_list_sites` then `gomnee_get_site` | Preview version, published version and last operation separately |
+
+If a site operation is uncertain, read its recorded state before proposing recovery. Reconciliation may finish an external change. Never repeat a deployment or publish a preview to find out what happened. When a tool is unavailable, state what you could verify and what remains unknown.
+
+Use the orientation steps below for a general workspace review or business planning.
 
 ### 1. Find the workspace and its state
 
@@ -89,7 +99,7 @@ The person must be present. This is a conversation.
    | A planned item, a brief, a draft or a review is waiting | `article` |
    | A question about the site itself | `audit` |
    | A campaign page | `campaign` |
-   | Standalone Instagram or YouTube work, uploaded media or a Social delivery | `social` |
+   | Standalone Instagram, YouTube or LinkedIn work, uploaded media or a Social delivery | `social` |
 | Gomnee behaved wrongly | `feedback` |
 
 Give the reason for the step: the reader's need, the saved evidence or the unfinished review. Empty Search Console data does not show that nobody wants a topic. Similar topics alone do not show that two pages compete.
