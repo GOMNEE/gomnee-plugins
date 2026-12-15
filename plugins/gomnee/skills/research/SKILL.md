@@ -14,6 +14,8 @@ Research in Gomnee is evidence attached to the Strategy. This skill covers the r
 
 Gathering sources for one specific article belongs to the `article` skill.
 
+When returning to an existing collection, read `gomnee_status_research_collection` first. Use `gomnee_result_research_collection` for the completed evidence. Report an unresolved hold and its collection ID if the outcome is uncertain. A status question never authorizes a new charge or refresh.
+
 Read [Working with Gomnee](../../references/working-with-gomnee.md) first, and [collecting.md](references/collecting.md) before any paid collection.
 
 ## Steps
