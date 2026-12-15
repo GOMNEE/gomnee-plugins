@@ -1,17 +1,23 @@
 ---
 name: start
-description: Get oriented in a Gomnee workspace and choose the next step. Use at the start of any Gomnee session and for "where do I begin", "what can you do with Gomnee", "set up my workspace", "review my business map", "what needs my attention", "what should I publish next", a pasted Gomnee link, or a request to reschedule, cancel, archive or restore saved content. On a new workspace it reviews the business map with the person first.
+description: Get oriented in a Gomnee workspace and choose the next step. Use at the start of any Gomnee session and for "where do I begin", "what can you do with Gomnee", "set up my workspace", "review my business map", "what needs my attention", "what should I publish next", a pasted Gomnee link, or a request to reschedule, cancel, archive or restore saved content. Route a named task immediately, including Social in a new workspace.
 ---
 
 # Start
 
-Find out where the workspace stands and name one useful next step. On a workspace with no Strategy yet, review the business map with the person first: everything Gomnee produces rests on it.
+Find out where the workspace stands and name one useful next step. For a general introduction, ask what the person wants to accomplish. For strategy work, review the business map together.
 
 This skill reads and reports. It spends nothing. The only thing it may propose is a correction to the business map, and only once the person has agreed the wording.
 
 Read [Working with Gomnee](../../references/working-with-gomnee.md) first.
 
 ## Steps
+
+### Start with the requested task
+
+For a Social request, including a pasted post link, use [Social](../social/SKILL.md) immediately. Resolve the workspace only if unknown. Start with the requested account, file, draft or schedule. Skip the orientation steps below. No website, Search Console, Strategy or Article is required.
+
+For another named task go directly to the relevant skill. Only use the following orientation steps for a general workspace review or business planning.
 
 ### 1. Find the workspace and its state
 

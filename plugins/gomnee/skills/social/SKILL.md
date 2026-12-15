@@ -15,6 +15,8 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first. Use t
 
 ## Prepare a draft
 
+For Google Drive, return the signed-in drivePickerUrl from `gomnee_list_social_media` when available. The owner selects files, confirms rights and saves copies to Assets. Read that tool again with driveImports set to recent and match the importId and position. Only saved items are ready. Ask which file belongs in each role when ambiguous. Never request a sharing link or credential.
+
 - Use `gomnee_list_social_media` with the channel. Follow nextCursor and resolve ambiguous names using the upload date, dimensions and duration. File details alone do not describe the picture. Keep private media in Gomnee. Ask for clarification when selection depends on what the picture shows. Copy the exact uploaded items in order, preserving their digests.
 - Check photoChecks for the intended use and videoChecks for video placement or cover. A cover may fit when a feed photo would fail. Check the complete draft and include all required credits. Avoid unsupported placements.
 - On Instagram use feed for one photo or an ordered carousel of photos and videos, reel for a single Reel, and story for one photo or video with empty text. A Reel can use a cover photo or a frame strictly before the end. Leave a Story or carousel video without a cover.
@@ -22,6 +24,8 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first. Use t
 - Once the person requests a saved draft, use `gomnee_save_social_media_draft` with a new commandId. For edits include postId and the current expectedVersion. Reuse an ID only for the identical request after an unclear result. For a conflict or matchesRequest false, keep the proposed changes, read the current revision and resolve the difference. Never overwrite another editor's changes silently.
 
 ## Review and schedule
+
+Use the smallest necessary access. Omit reviewAccess for an ordinary read. When offered, preview adds media read and approval adds publish for a specific time. Saving needs work. An account with publishing disabled needs an owner in Warehouse → Sources. Missing client consent is a separate issue. Check the review route before asking for a viewer connection. For an unsupported original, open the exact signed-in review in Gomnee.
 
 Read the exact saved revision with `gomnee_review_social_draft`. For scheduling include a future instant with an explicit offset and a named time zone. Show the owner the account, format, media order, text, settings, cover and returned local date and time. Check that the time is still in the future. If the review changed or expired, review again.
 
