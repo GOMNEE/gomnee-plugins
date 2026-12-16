@@ -26,6 +26,10 @@ Never use an image whose source you cannot name.
 | How it is set | In the draft's media | In the draft's media, tied to a section | A separate proposal: [article-covers.md](article-covers.md) |
 | Alt text | What the image shows | What the image shows | Leads with the topic |
 
+## Private photos
+
+Use the signed-in upload link from `gomnee_host_image` to let the owner select a checked photo in Assets when offered. Manage Google Drive access in Warehouse. A selected Drive file becomes a private copy. Check the preview and rights with the person before making the exact image public. Keep the command ID to recover the receipt. Stop if the person cancels. Once hosted, use the receipt URL, actual dimensions, required credit and descriptive alt text in a whole draft proposal. If placement fails or is declined, explain that the image is already public and retry only placement on request.
+
 ## Steps
 
 1. **Decide the role of each image:** one hero, and inline images tied to their sections.
