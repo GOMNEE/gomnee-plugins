@@ -21,12 +21,15 @@ Read [Working with Gomnee](../../references/working-with-gomnee.md) first.
 
 ## Find the entry point
 
-For a saved Article, match the title and workspace with `gomnee_list_articles` if needed. Read the exact revision with `gomnee_read_article` and its checks with `gomnee_get_quality_report`. Return the first blocking finding with its location and fix. After an edit, verify the saved revision before asking for review. Approval and publication each require their own decision.
+Pass a remembered title as `query` to `gomnee_list_articles`. Match the workspace and saved title, including earlier names. If several fit, ask one question using their dates or topics. Older servers support paging without a query. Use a pasted Article link directly.
+
+Read `gomnee_read_article` before writing. Compare the applied brief and current revision with `resume.pending`, the last decision and the confirmed published revision. A proposed title may still need review. Link to that proposal. A scheduled or uncertain attempt cannot establish what is live. Answer a status question with reads alone.
 
 | Request and saved state | Start at |
 | --- | --- |
 | A planned item with no Article | Prepare (step 2), then Brief |
-| An applied brief and no draft | Draft |
+| An applied brief with a prerequisite or new sources | Repair it once, including any format upgrade |
+| An eligible applied brief and a request for a draft | Draft |
 | A draft without images | Images |
 | A change to an existing draft or published Article | Edit (step 12). No new brief unless Gomnee asks for one |
 | A saved proposal or review to return to | Read `gomnee_get_proposal_status` first and follow its decision |
@@ -40,22 +43,24 @@ Enter at the stage that fits. Do not repeat a finished stage.
 
 ### Find and read
 
-1. **Find the work** with `gomnee_list_articles`, or use the Article or planned item a pasted link names.
+1. **Find the work** as above. If there is no match, offer the smallest planning step. Never create a duplicate to resolve uncertainty.
 2. **Prepare, if needed.** A planned item without an Article needs `gomnee_prepare_article`. It opens the Article and costs nothing.
-3. **Read the Article.** `gomnee_read_article` returns the state, the `contextDigest` a proposal needs, how to propose, and the current brief and draft whole. Read its other parts (evidence, sources, internal links, quality checks) by name with `gomnee_read_context_parts`, several in one call.
+3. **Read the Article.** `gomnee_read_article` returns the state, the `contextDigest` a proposal needs, how to propose, and the parts that fit. Follow page offsets to the end of each needed part. Read its other parts (evidence, sources, internal links, quality checks) by name with `gomnee_read_context_parts`, several in one call.
+
+Use `gomnee_guide` with the returned `proposalGuidance.guideTopic` for the relevant form. For a requested brief change use `article/revise-brief`. Fall back to the full `gomnee_submit_article_proposal` guide when the topic is unavailable. Never use submit as preview. Owner policy can apply a proposal immediately.
 
 ### Brief
 
 4. **Check the angle before writing.** Verify every factual premise the planned angle rests on against primary sources, above all claims about other companies' products, prices, versions or rules. If a premise is wrong, say so. Reframe within the planned item when it still holds; otherwise recommend changing the planned item.
-5. **Research the actual questions.** Use the company's accepted expertise, saved search research and passages from primary sources. Follow [research-and-sources.md](references/research-and-sources.md). Record gaps instead of inventing proof.
+5. **Research the actual questions.** Use the company's accepted expertise, saved search research and passages from primary sources. Follow [research-and-sources.md](references/research-and-sources.md). Use the Article’s pinned company context. Accessible material counts as read only after inspection. Choose the supporting passage, check what it substantiates, and cite public proof for factual claims. Internal Strategy alone cannot substantiate a public claim. Remove or qualify unsupported claims. Explain how adopting a source changes the brief basis and may require a new draft before adopting it.
 6. **Build the brief** from the brief card in [editorial-standard.md](references/editorial-standard.md) and the targets in [house-defaults.md](references/house-defaults.md). Connect the company's expertise to a specific contribution. Choose real pages to link with `gomnee_find_internal_links`. For a tutorial, establish the first-hand evidence, or record that it is written from documentation only.
-7. **Submit the brief** with `gomnee_submit_article_proposal` and read the receipt. Do not draft until the brief has been applied.
+7. **Submit the brief** with `gomnee_submit_article_proposal` and read the receipt. Stop at a requested review. Only draft when asked and the applied brief is eligible. Follow the returned repair if a prerequisite remains.
 
 ### Draft
 
 8. **Read the Article again** after the brief is applied.
 9. **Write the complete draft from that brief.** A draft keeps the sections its brief gave it, with the same keys in the same order. A change to the structure needs a brief change first, then a new draft. Follow [on-page.md](references/on-page.md), [internal-links.md](references/internal-links.md) and, when the market's language differs from the conversation, [localization.md](references/localization.md).
-10. **Submit the draft** with `gomnee_submit_article_proposal`. The receipt lists the checks that did not pass.
+10. **Submit the draft** with `gomnee_submit_article_proposal`. The receipt checks the candidate. Verify the applied revision on a fresh read before requesting a review.
 
 ### Images
 
@@ -64,8 +69,8 @@ Enter at the stage that fits. Do not repeat a finished stage.
 ### Edit and revise
 
 12. **Change part of a draft with `gomnee_propose_article_edit`.** Give only what changes: fields, the search title or description, the opening, whole sections by key, claims. Everything left out stays as it is. Use `gomnee_submit_article_proposal` for the first draft and for changes to authors, media or citations.
-13. **Fix what review found.** `gomnee_get_quality_report` shows the saved revision's findings and how many checks are left. Fix each one you can in a new proposal against a fresh read. For a saved proposal that needs correction, follow [proposal-iteration.md](references/proposal-iteration.md).
-14. **Reviewer feedback becomes a new proposal.** Never resend an old base. Withdraw your outdated pending proposals with `gomnee_withdraw_proposal`.
+13. **Fix what review found.** Read `gomnee_get_quality_report`. Report the first blocker from `effectiveReview` with its location and repair. Keep warnings and editorial advice separate. An earlier saved scorecard can disagree with the governing standard. Never request a waiver for a warning.
+14. **Resume a saved proposal.** Inspect the decision first. Amend a pending proposal when permitted using [proposal-iteration.md](references/proposal-iteration.md). After application, edit the saved revision. Ask before withdrawing a proposal. If a response was lost, look up your submission ID before retrying.
 
 ### Approve and publish, only when asked
 

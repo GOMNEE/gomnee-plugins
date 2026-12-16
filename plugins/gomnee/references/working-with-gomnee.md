@@ -40,7 +40,7 @@ Every change to Strategy, the plan, a brief or a draft is a proposal.
 3. Read the receipt. It says one of two things:
    - **Pending.** Give the person the exact review link, or the review card where the host shows one. A chat reply is never an approval.
    - **Applied under the owner's settings.** Read fresh state and continue only the work already asked for.
-4. If the response was lost or unclear, read `gomnee_get_proposal_status` before anything else. A proposal can be saved even when the answer did not arrive.
+4. If the response was lost or unclear, read `gomnee_get_proposal_status` before anything else. If your Article proposal ID was lost, pass the Article ID and original `submissionId` in place of `proposalId`. Use only one selector. On an older server or inconclusive result, inspect the saved work and pause. Never send a replacement merely to check a result.
 
 `gomnee_wait_for_decision` waits a short time for a pending human decision. Use it only while the person wants you to wait. A timeout is not an approval. Withdraw your own outdated pending proposals with `gomnee_withdraw_proposal`.
 
