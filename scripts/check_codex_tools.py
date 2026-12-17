@@ -19,7 +19,6 @@ from codex_package import ROOT
 from package import MCP_URL
 
 NAMES = json.loads((ROOT / "contract/gomnee-server.json").read_bytes())["toolNames"]
-APP_ONLY = "gomnee_begin_review_connection"
 # Keep the fixture over 64,000 bytes even with the shortest tool names.
 TOOLS = [{
     "name": name,
@@ -27,7 +26,6 @@ TOOLS = [{
     "inputSchema": {"type": "object", "properties": {
         "workspaceSlug": {"type": "string", "description": "Example workspace. " * 64},
     }},
-    **({"_meta": {"ui": {"visibility": ["app"]}}} if name == APP_ONLY else {}),
 } for name in NAMES]
 
 # Ask Code Mode for functions it can actually call, including deferred tools.
@@ -139,7 +137,7 @@ def check(root, server):
           "Check the Gomnee catalog")
     if not server.visible:
         raise SystemExit("Codex did not return a Gomnee tool catalog")
-    expected = sorted(set(NAMES) - {APP_ONLY})
+    expected = sorted(set(NAMES))
     if server.visible != expected:
         missing = sorted(set(expected) - set(server.visible))
         extra = sorted(set(server.visible) - set(expected))

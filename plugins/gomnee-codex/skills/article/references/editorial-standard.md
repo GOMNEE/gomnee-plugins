@@ -2,9 +2,9 @@
 
 When `gomnee_approve_article` returns `article_quality_required`, read its blocker
 IDs and the exact current `gomnee_review_article` packet. Correct actionable
-failures first. Under manual policy, return the independently activated human
-review card or native Article review link for the person's criteria and named
-exceptions. Never operate that human connection or claim a human review.
+failures first. Under manual policy, show the saved review and link to
+the exact draft in Gomnee for the person's criteria and named exceptions.
+Never ask for browser activation or claim a human decision.
 
 When the owner has enabled `article_approval=allow_automatically`, authorized the
 editorial decision, and the advertised approval schema accepts `editorialReview`,
@@ -23,8 +23,8 @@ each finding's `locations`. A `warning` never blocks; fix it only where that
 improves the Article. Weigh the `editorialScorecard` notes as an editor's
 suggestions: they never gate approval, and a suggested line is not an
 instruction. Under automatic policy, omit `editorialReview`; policy approves
-only clean lint and never waives an error. Otherwise return the review card or
-native link, where the person waives any remaining `waivable` error with a
+only clean lint and never waives an error. Otherwise show the review and link to the
+draft in Gomnee, where the person waives any remaining `waivable` error with a
 reason and signs. Never sign or write a waiver reason for them.
 
 Use this for the brief and the draft. It condenses Gomnee's Article quality
