@@ -26,9 +26,9 @@ authors a local exact proposal; it never starts Gomnee's hosted writer.
    `resultPage` offset/digest sequence, and assemble every page before treating
    the JSON as complete. Reuse one preparation command when paging its context.
 5. Request `gomnee_review_cms_article_update`. Article read and approve consent
-   enable the saved review card or native URL. The person independently enables
-   the browser review connection and makes the exact decision. The model must
-   never generate or transmit the browser verifier or claim a human decision.
+   enable the saved review card or native URL. The person decides on the exact output
+   in signed-in Gomnee. Opening a review makes no change. Never request another
+   authorization inside a card or claim a human decision.
 6. Read the saved proposal to confirm approval and its exact approval ID. Only
    the person's separate instruction to update the public original authorizes
    `gomnee_update_cms_article`, requiring `gomnee:article:publish`. Never infer that

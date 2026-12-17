@@ -50,7 +50,7 @@ claude plugin validate ./plugins/gomnee --profile directory
 python3 scripts/check_codex_tools.py
 ```
 
-The last check needs the Codex CLI. It installs the marketplace in a temporary home and compares the callable tools in Code Mode with the server contract. Local fixtures provide the MCP catalog and model responses. No Gomnee login, workspace access or model credits are needed. The test excludes `gomnee_begin_review_connection`, which is reserved for the app. The [CI workflow](.github/workflows/check.yml) pins both client versions.
+The last check needs the Codex CLI. It installs the marketplace in a temporary home and compares the callable tools in Code Mode with the server contract. Local fixtures provide the MCP catalog and model responses. No Gomnee login, workspace access or model credits are needed. Every entry in the server contract must be discoverable. Browser activation tools have been retired. The [CI workflow](.github/workflows/check.yml) pins both client versions.
 
 The archive is reproducible. It contains the portable manifests, the license, the third-party notices, the icon and the skill and reference Markdown. The build checks the ChatGPT listing fields against the directory's limits, and its receipt lists under `missingForReview` any listing URL a review still needs. It leaves out the Claude-only connection settings. The build makes no network request and submits nothing.
 

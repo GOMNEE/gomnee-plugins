@@ -7,8 +7,6 @@
     "gomnee_approve_article",
     "gomnee_approve_cms_article_revision",
     "gomnee_attach_article_source",
-    "gomnee_begin_cms_article_review_connection",
-    "gomnee_begin_review_connection",
     "gomnee_cancel_research_collection",
     "gomnee_change_social_schedule",
     "gomnee_configure_site_source",

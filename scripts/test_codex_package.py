@@ -52,7 +52,8 @@ class CodexPackageTests(unittest.TestCase):
         names = set(read(ROOT / "contract/gomnee-server.json")["toolNames"])
         self.assertLessEqual({"gomnee_list_publications", "gomnee_list_social_posts",
                               "gomnee_list_workspaces", "gomnee_guide",
-                              "gomnee_begin_review_connection"}, names)
+                              "gomnee_get_proposal_status"}, names)
+        self.assertFalse(any(name.endswith("review_connection") for name in names))
         self.assertGreaterEqual(sum("_social_" in name for name in names), 15)
 
     def test_claude_still_uses_its_own_loopback_registration(self):
