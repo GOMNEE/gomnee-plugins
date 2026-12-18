@@ -76,7 +76,7 @@ Use `gomnee_guide` with the returned `proposalGuidance.guideTopic` for the relev
 
 ### Approve and publish, only when asked
 
-15. **Approval.** When the person asks for final approval, `gomnee_approve_article` requests it for the exact current revision under the owner's settings. A blocker must be fixed in a new revision or, where it allows a waiver, waived by the person, with their reason, when they sign. An approval stands for that exact draft: an edit makes a new draft that needs its own. Never sign, waive or write a waiver reason for them. An editor's scorecard is guidance and does not gate approval. "Queued for review" is not "approved".
+15. **Approval.** When the person asks for final approval, `gomnee_approve_article` requests it for the exact current revision under the owner's settings. A blocker must be fixed in a new revision or, where it allows a waiver, waived by the person, with their reason, when they sign. When the person reviews with `gomnee_review_article`, lead with its `nextStep`, which names what stands before their signature. An approval stands for that exact draft: an edit makes a new draft that needs its own. Never sign, waive or write a waiver reason for them. An editor's scorecard is guidance and does not gate approval. "Queued for review" is not "approved".
 16. **Publication.** Only when the person asked to publish, use `gomnee_publish_article` for the exact approved revision. Read the recorded publication state before saying it is live.
 
 ## Writing rules that matter most
