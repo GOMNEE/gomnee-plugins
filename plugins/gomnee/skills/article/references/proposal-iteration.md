@@ -31,7 +31,7 @@ specific gap and return the exact saved review link.
 Use `gomnee_amend_article_proposal` only when advertised and when its current
 guidance permits the source proposal and requested change. Copy the exact
 source proposal ID/digest, fresh owning context digest and supported amendment
-form. Existing section and claim keys identify what changes; unsupported
+form. Existing section keys identify what changes; unsupported
 additions, removals or reordering need the ordinary complete proposal form.
 There is no arbitrary JSON patch operation.
 
@@ -51,36 +51,30 @@ Amendment does not grant final Article approval or publication.
 ## Repair the named finding
 
 Treat the report's exact path as a diagnostic location, not permission to write
-that path. For a FAQ finding, read the affected question and answer, its accepted
-brief plan and supporting evidence. Match the exact returned FAQ key or question;
-fix that answer in the supported form instead of changing unrelated FAQs or
-section prose. When the question or commission needs to change, propose the
-brief correction first. Preserve the distinction between a missing commissioned
-FAQ, a question not in the accepted plan, a short answer and unsupported content.
-When the advertised form replaces the whole FAQ or another nested field,
-read that complete field and preserve every unchanged item; an amendment does
-not recursively merge an incomplete replacement.
+that path. Read the affected text and its supporting evidence, then fix that
+one thing in the supported form instead of changing unrelated prose. Fix a
+blocker; a warning is advice. When the advertised form replaces a whole nested
+field, such as the FAQ, read that complete field and preserve every unchanged
+item: an amendment does not recursively merge an incomplete replacement.
 
 For a tutorial, check whether an actual run and a suitable public excerpt exist.
-Retained documentation cannot become first-hand output. Keep verification date,
-environment, covered versions and evidence truthful. If no publishable run
-exists, follow the returned docs-only disclosure and human exception guidance;
-never claim an agent assessment is a completed human check.
+Retained documentation cannot become first-hand output. Keep the verification
+date, environment, covered versions and evidence truthful. If no run exists,
+say in the public text that the tutorial is written from documentation.
 
-## Retain a draft after an evidence-only brief repair
+## Retain a draft after a brief change
 
-A conservative evidence-only correction can leave the accepted reader task,
-structure and writing commitments intact. Propose that correction through the
-normal brief review. Gomnee decides whether the exact change is eligible to
-retain the existing draft; do not infer eligibility from your explanation.
+A change to the brief that leaves its sections intact, such as new sources or
+notes, can keep the existing draft. Propose it through the normal brief review.
+Gomnee decides whether the exact change keeps the draft; do not infer that from
+your explanation.
 
-After an eligible brief is applied by a human or under workspace settings, read fresh context. Confirm Gomnee
-retained the complete draft as a new revision, including its rich content and
-evidence, before continuing. That revision is unapproved and needs the ordinary
-Article quality and a fresh final approval decision; earlier approval does not transfer. There is
-no reason to reconstruct or resubmit an already retained complete draft.
+After the brief is applied by a human or under workspace settings, read fresh
+context. Confirm Gomnee retained the complete draft as a new revision before
+continuing. That revision is unapproved and needs a fresh final approval; an
+earlier approval does not transfer. There is no reason to reconstruct or
+resubmit a retained complete draft.
 
-Changes to the reader task, section plan, claim wording or other semantic commitments
-need rework under the new brief. Follow the returned guidance and repair the
-affected draft. Neither carrying content forward nor applying a brief establishes
-that new evidence corroborates the Article's claims.
+A change to the sections needs a new draft under the new brief. Neither
+carrying content forward nor applying a brief establishes that new evidence
+supports the Article's claims.

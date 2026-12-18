@@ -11,9 +11,7 @@ never assume that publication preserves a field the destination cannot carry.
   repeat it inside the body.
 - Gomnee renders each planned section as a second-level heading followed by
   its Markdown. Prefer third-level headings for subsections and never repeat
-  the page's main heading. When the current contract permits a useful additional
-  H2 in draft Markdown, it can satisfy a commissioned H2 secondary term without
-  changing the accepted section headings. Keep the reading order clear.
+  the page's main heading. Keep the reading order clear.
 - Keep heading levels in order. Headings help a reader scan the argument;
   they are not a keyword list.
 
@@ -21,29 +19,26 @@ never assume that publication preserves a field the destination cannot carry.
 
 - Accurate, specific, and in the Article's language. It must be fulfilled by
   the body.
-- Include the reviewed primary phrase naturally, ideally near the start. The
-  applied brief determines the title and intended H1; change it through a brief
-  proposal when necessary.
-- Keep it accurate and readable. The separate search-title house limit is at
-  most 60 Unicode characters; use the exact server guidance and reviewed
-  exceptions. Search engines may still rewrite it.
+- Include the main phrase naturally, ideally near the start. The brief gives a
+  working title; the draft's title is its own.
+- Keep it accurate and readable. The separate search-title house target is at
+  most 60 Unicode characters. Search engines may still rewrite it.
 - Distinct from other pages on the same site.
 
 ## Summary
 
-- One or two sentences that say what the reader gets. Preserve the applied
-  brief's summary.
-- Fill the explicit search description separately: the house default is
-  140–160 Unicode characters with the reviewed primary phrase. Accuracy and
-  natural writing matter alongside that commitment; a useful deviation needs
-  the human's reasoned exception. Do not assume the site derives it from summary.
+- One or two sentences that say what the reader gets.
+- Fill the explicit search description separately: the house target is
+  140–160 Unicode characters with the main phrase. Accuracy and natural
+  writing matter more than the count. Do not assume the site derives it from
+  the summary.
 
 ## Slug
 
 - Lowercase words joined by hyphens, in the Article's language, with the core
   phrase and nothing else.
 - **The slug cannot change after the first publication.** Choose it carefully
-  in the reviewed brief and preserve it in the draft.
+  in the first draft.
 
 ## Images and media
 
@@ -51,9 +46,8 @@ never assume that publication preserves a field the destination cannot carry.
   image shows in its alternative text; decorative images need none.
 - Do not reference an image the site does not have. Media rights must be
   clear before publication.
-- Meet commissioned useful visual requirements; a missing or unhelpful image
-  is an editorial task, not permission to invent a URL. A format exception
-  needs the human's exact review.
+- A missing or unhelpful image is an editorial task, not permission to invent
+  a URL.
 
 ### Host an image with Gomnee
 
@@ -100,8 +94,8 @@ review before creating a new unapproved Article revision.
 Use the reviewed mapping's declared owner for generated markup. Applicable
 Article/BlogPosting and selected FAQ/HowTo entities come from the same visible
 content and real destination facts, with consistent author, dates and headline.
-Do not add a second competing generator or promise rich results. Commission
-useful FAQ or procedure content for the reader task, then check faithful public
+Do not add a second competing generator or promise rich results. Write FAQ or
+procedure content when the reader task needs it, then check faithful public
 rendering separately.
 
 ## Search features worth writing for

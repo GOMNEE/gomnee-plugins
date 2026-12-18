@@ -13,8 +13,8 @@ real, relevant pages.
   candidates or none when the inventory has no relevant pages. Its inbound
   suggestions preserve the exact writer-authored plan for current inventory
   pages; they are not newly generated insertion sentences or proof of a live
-  destination. Read source passages and write a fitting transition before
-  submitting the brief. Preserve the applied anchor sentences in the draft.
+  destination. Read source passages and write a fitting transition in the
+  draft.
 - Never invent a URL. If the right page does not exist, say so to the person
   — it may be a content gap worth a new Asset — instead of linking somewhere
   merely related.
@@ -29,15 +29,15 @@ real, relevant pages.
 - **Within the topic:** Articles serving the same Territory, so related pages
   reinforce each other.
 
-The house default is 3–5 relevant contextual inventory links in their planned
-sections and 2–3 inbound source-page suggestions with complete anchor sentences.
-Choose useful pages from the actual inventory. Sparse inventory needs a
-specific reviewed smaller plan and human exception; irrelevant links cannot
-satisfy a target. Follow current findings and accepted commitments.
+The house target is 3–5 relevant contextual inventory links and 2–3 inbound
+source-page suggestions with complete anchor sentences. It is advice. Choose
+useful pages from the actual inventory. With a sparse inventory, link fewer:
+an irrelevant link is worse than a missed target.
 
 Inbound suggestions are the owner's separate insertion checklist. Proposing
-them does not edit other pages or place inbound links automatically. Saved
-inventory and acquisition dates are not fresh URL-resolution evidence.
+them does not edit other pages or place inbound links automatically. Gomnee
+warns about a link it holds no public read for; check that such a link
+resolves before the Article is approved.
 
 ## How to write them
 
