@@ -54,7 +54,7 @@ Is it something the brand wants to be known for, not just rank for?
 
 7. **Submit with `gomnee_submit_strategy_proposal`**, using the `contextDigest` from your latest read. One proposal can carry several Territory and Demand changes, reviewed as a whole. Follow the tool's description for the form.
 8. **Cite only what Gomnee returned:** entities from the business map, Search Console queries by their exact text, pages by their full address. A refusal says which citation was not accepted and what would be.
-9. **Read the receipt** and hand over the review link when it is pending.
+9. **Read the receipt.** When it is pending, the person decides it in the review card or at the review link, or asks you to decide it.
 10. **Confirm** with `gomnee_read_strategy`: the outline shows the new Territories and Demands.
 
 ### Add Demands over time
@@ -84,7 +84,7 @@ If a Strategy proposal is refused because the Strategy must first be aligned wit
 
 - The Territories. They are positioning: you draft, the person owns.
 - Which candidates to hold back for lack of evidence.
-- Every pending proposal, at its review link.
+- Every pending proposal: in the review card, at its review link, or by asking you to apply it, reject it or send it back.
 - Corrections to the business map.
 
 ## Do not

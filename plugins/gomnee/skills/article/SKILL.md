@@ -89,7 +89,7 @@ Use `gomnee_guide` with the returned `proposalGuidance.guideTopic` for the relev
 
 ## What the person decides
 
-- Each brief and draft, at its review link, unless the owner's settings apply it.
+- Each brief and draft, unless the owner's settings apply it: in the review card, at its review link, or by asking you to apply it, reject it or send it back.
 - Rights for every image, and whether it may be public.
 - Approval of the exact revision, and any waiver.
 - Publication.
