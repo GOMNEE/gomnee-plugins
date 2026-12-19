@@ -38,7 +38,7 @@ Every change to Strategy, the plan, a brief or a draft is a proposal.
 1. Show the person a short summary of what you are about to submit, unless they already agreed it.
 2. Submit with a new `submissionId`. Reuse a `submissionId` only to retry the identical proposal after a lost response.
 3. Read the receipt. It says one of two things:
-   - **Pending.** Show the saved proposal and link to the exact decision in Gomnee. No card needs a separate authorization. A chat reply is never an approval.
+   - **Pending.** Show the saved proposal. The person decides it in the review card or at its review link in Gomnee. No card needs a separate authorization. When the person asks you in this conversation to apply it, reject it or send it back with a note, call `gomnee_decide_proposal` for the version you last read, if this connection may apply proposals. Decide only what they asked for: a summary, a silence or your own judgement is not a request. A note sent back is saved with the proposal; write the new proposal from it yourself.
    - **Applied under the owner's settings.** Read fresh state and continue only the work already asked for.
 4. If the response was lost or unclear, read `gomnee_get_proposal_status` before anything else. If your Article proposal ID was lost, pass the Article ID and original `submissionId` in place of `proposalId`. Use only one selector. On an older server or inconclusive result, inspect the saved work and pause. Never send a replacement merely to check a result.
 

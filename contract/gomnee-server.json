@@ -11,6 +11,7 @@
     "gomnee_change_social_schedule",
     "gomnee_configure_site_source",
     "gomnee_connect_campaign_hosting",
+    "gomnee_decide_proposal",
     "gomnee_deploy_site_preview",
     "gomnee_disconnect_site_source",
     "gomnee_discover_alexandria",

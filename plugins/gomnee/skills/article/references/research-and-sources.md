@@ -95,7 +95,7 @@ stage and `sourceFailure.limit` kind/maximum. These are separate from the
 larger-response mode or automatic alternate collector; a publisher's smaller
 public text page can be read under the same access rules, but a different URL
 does not silently replace an exact ranked result. Keep an unsupported original
-body disclosed and use the permitted exact review path for any exception.
+body disclosed.
 
 A denied source is missing evidence, not a successful capture. Pair the
 returned `sourceFailure` with the exact attempted URL/read ID and request ID.
@@ -105,10 +105,8 @@ alone does not establish a paywall, login requirement or retention restriction.
 Do not imply an automatic retry, sign-in fallback or paid SERP refresh will
 bypass it. A permitted different page is supplementary evidence, not the exact
 missing ranked body; neither snippets nor truncated text are complete coverage.
-Use only the current connection's advertised exact review/exception path. An
-independent person or explicit owner-policy delegation may allow a named
-exception, while unavailable evidence stays `not_assessed`. An exception is not
-a passing assessment; pending assessment is not approval or publication.
+Unavailable evidence stays `not_assessed`. Do not write a claim that only the
+missing source could support.
 
 Submit selected source `{id, digest}` references as `publicSourceReads` and
 saved research `{kind, id, digest}` references as `researchResources` when the
@@ -163,16 +161,14 @@ pagination unless the current tool provides it.
 
 Saved SERP metadata and snippets cannot establish coverage parity or relative
 novelty. Those judgments need complete retained competitor bodies for the exact
-query and market, plus substantive review. Missing evidence stays unassessed;
-ordinary readiness cannot call it a pass.
+query and market, plus substantive review. Missing evidence stays unassessed.
 
 Real first-hand testing needs actual commands/results, date, environment and
 covered versions. A labelled hypothetical example may explain reasoning but is
-not a run or customer outcome. Untested tutorials need the prescribed public
-docs-only disclosure and an exact authorized exception through the review path
-in [editorial-standard.md](editorial-standard.md). Keep remaining editorial
-tasks in the brief's gaps and draft cautions; explain in public prose only limits
-that change the reader's decision or the required verification disclosure.
+not a run or customer outcome. An untested tutorial says in its public text that
+it is written from documentation, and never presents documentation as a run.
+Keep remaining editorial tasks in the brief's notes and the draft's cautions;
+explain in public prose only limits that change the reader's decision.
 
 Website Inspiration is retained evidence from explicitly followed publisher feeds.
 The v4 feed adds `source: website` and `format: website_article`; the existing

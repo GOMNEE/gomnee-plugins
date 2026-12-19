@@ -27,9 +27,10 @@ credentials in chat.
    private Creative/Chat IDs as a hosting receipt.
 4. **Return the exact Owner review.** Read the saved receipt and give its
    authenticated review link. The person sees the exact cover and alternative
-   text and chooses whether to save it. A pending cover stays pending even
-   when the workspace automatically applies ordinary draft proposals. You do
-   not operate the human review on their behalf.
+   text and chooses whether to save it, in the review card or at the link. A
+   pending cover stays pending even when the workspace automatically applies
+   ordinary draft proposals. Decide it with `gomnee_decide_proposal` only when
+   the person has seen the cover and asked you to.
 5. **Confirm the saved result.** After the recorded Owner decision, read fresh
    Article context. Applying the cover creates a new unapproved revision and
    preserves the other Article content. Earlier editorial approval does not

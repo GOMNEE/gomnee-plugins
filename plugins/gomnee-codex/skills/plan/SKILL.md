@@ -58,7 +58,7 @@ From `research`, per Demand: the primary keyword, the secondaries, the format th
 ### Submit
 
 10. **Submit one proposal** with `gomnee_submit_planner_proposal`, following the tool's description for the form. In the rationale, say why the plan has fewer items than the allocation.
-11. **Read the receipt** and hand over the review link when it is pending.
+11. **Read the receipt.** When it is pending, the person decides it in the review card or at the review link, or asks you to decide it.
 12. **Confirm** with `gomnee_list_articles`: the planned items appear there.
 
 ### Change an accepted item
