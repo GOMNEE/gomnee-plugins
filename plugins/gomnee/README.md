@@ -1,12 +1,12 @@
 # Gomnee
 
-Gomnee turns a company's business context, strategy, website evidence and Google Search Console data into planned, reviewed content. This plugin connects your assistant to your Gomnee workspaces and adds nine skills that guide the work from a first strategy to a reviewed article.
+Connect your assistant to a Gomnee workspace. Nine skills help you choose reader questions, research search results, plan articles and review drafts with their sources.
 
-Your assistant does the thinking and writes proposals. Gomnee keeps the accepted state and records every decision. Nothing is approved or published unless you decide it, or your own approval settings do.
+Your assistant proposes changes. Gomnee records each decision and applies your approval rules.
 
 ## What you need
 
-- A Gomnee account with a workspace. Gomnee is invite-only at the moment.
+- A [Gomnee account](https://app.gomnee.com/sign-up) and a workspace. For strategy, research and articles, connect Google Search Console.
 - The workspace owner signs in when the plugin first connects.
 
 ## Skills
@@ -27,9 +27,9 @@ The usual order is start, strategy, research, plan, article. Ask in your own wor
 
 ## Install in Claude
 
-In the Claude app: Customize, Plugins, Add marketplace, then enter `GOMNEE/gomnee-plugins` and install Gomnee.
+In the Claude app, open **Customize → Plugins → Add → Add marketplace**. Enter `GOMNEE/gomnee-plugins` and install Gomnee.
 
-In Claude Code:
+For Claude Code, run
 
 ```bash
 claude plugin marketplace add GOMNEE/gomnee-plugins
@@ -42,7 +42,7 @@ To update, refresh the marketplace and the plugin in your plugin manager, then s
 
 ## Use another assistant
 
-The Gomnee connection works without this plugin. In ChatGPT or another assistant that supports MCP, connect `https://app.gomnee.com/mcp` and sign in with your Gomnee account. The skills in this plugin install in Claude.
+For Codex, follow the [Codex install instructions](https://github.com/GOMNEE/gomnee-plugins#install-in-codex). In another assistant that supports remote MCP and OAuth, connect `https://app.gomnee.com/mcp` and sign in with your Gomnee account.
 
 ## What the plugin sends and fetches
 
@@ -63,7 +63,7 @@ The Gomnee connection works without this plugin. In ChatGPT or another assistant
 
 ## Support
 
-Documentation and contact: https://gomnee.com
+[Assistant guide](https://gomnee.com/docs/assistants) · [Contact support](https://gomnee.com/support)
 
 - [Privacy policy](https://gomnee.com/privacy)
 - [Terms of service](https://gomnee.com/terms)

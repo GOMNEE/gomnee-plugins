@@ -96,7 +96,7 @@ Three to five PNG images, at least 1,000 pixels wide, cropped to the card, each 
 | Check whether the portal accepts the client ID in `plugins/gomnee/.mcp.json`, or wants the address only. It did not stop a privately added plugin from connecting in the Claude app on 2026-11-23 | Plugin |
 | Every permission the server lists is assigned to Claude's clients. A fresh plugin install signed in and listed workspaces on 2026-11-23, which points that way for the Claude app; not checked permission by permission, and not for Claude Code | Owner, in the sign-in provider |
 | Confirm each compliance statement above | Owner |
-| Decision to list while Gomnee is invite-only | Owner |
+| Decide when to submit the plugin for directory review | Owner |
 
 ## Known later changes
 

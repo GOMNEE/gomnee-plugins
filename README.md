@@ -1,26 +1,48 @@
 # Gomnee plugins
 
-The Gomnee plugin for Claude, Codex and ChatGPT. It provides skills and a connection to the Gomnee MCP server at `https://app.gomnee.com/mcp`.
+Use Claude or Codex to find the questions your readers ask, check what ranks on Google and draft an article with sources. The plugin connects to your [Gomnee](https://gomnee.com/) workspace through MCP and adds [nine skills](plugins/gomnee/README.md#skills). Your approval settings control which proposals take effect.
 
-This repository holds exactly what ships. The Gomnee product and its MCP server live elsewhere, and skills are drafted elsewhere before they are promoted here.
+[Setup guide](https://gomnee.com/docs/assistants) · [Permissions and data](plugins/gomnee/README.md#what-the-plugin-sends-and-fetches) · [Support](https://gomnee.com/support)
 
-## Install in Claude Code
+## Install
 
-```bash
+You need a [Gomnee account](https://app.gomnee.com/sign-up) and a workspace. Connect Google Search Console for strategy, research and articles. To try Gomnee before signing up, [run a free site audit](https://app.gomnee.com/audit).
+
+### Claude app
+
+In the Claude app, open **Customize → Plugins → Add → Add marketplace**. Enter `GOMNEE/gomnee-plugins`, add **Gomnee** and connect your workspace.
+
+### Install in Claude Code
+
+```sh
 claude plugin marketplace add GOMNEE/gomnee-plugins
 claude plugin install gomnee@gomnee
 ```
 
-The first Gomnee request opens the Gomnee sign-in and consent page. What the plugin does, sends and fetches is described in the [plugin README](plugins/gomnee/README.md).
+Open `/mcp` in Claude Code, choose Gomnee and sign in. The [Claude guide](https://gomnee.com/claude) covers setup and permissions.
 
-## Install in Codex
+### Install in Codex
 
-```bash
+```sh
 codex plugin marketplace add GOMNEE/gomnee-plugins
 codex plugin add gomnee@gomnee
 ```
 
-For an existing Git install, run `codex plugin marketplace upgrade gomnee`, then `codex plugin add gomnee@gomnee` and start a fresh chat. The plugin registers the MCP connection itself. No separate server entry in `config.toml` is needed.
+Start a new chat. The plugin registers the MCP connection for you. To update an existing Git install, run `codex plugin marketplace upgrade gomnee`, then `codex plugin add gomnee@gomnee` and start a fresh chat.
+
+### Other MCP clients
+
+The server address is `https://app.gomnee.com/mcp`. For clients that support remote MCP and OAuth, connect the server and sign in. The [portable plugin package for ChatGPT](#build-and-check) is a separate build.
+
+## Try it in a workspace
+
+Start with a read-only request.
+
+> Where did I leave off in Gomnee? Show me what needs my review before making any changes.
+
+Then choose a question from your plan and ask the assistant to research it. Gomnee quotes new research before it starts. You can review a draft and its sources before deciding whether to publish.
+
+If you also need a destination for approved articles, the [personal site starter](https://github.com/GOMNEE/starter-personal-site) includes a publishing API and private previews.
 
 ## Layout
 
