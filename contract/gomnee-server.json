@@ -130,6 +130,7 @@
     "gomnee_search_article_sources",
     "gomnee_search_research_web",
     "gomnee_search_web",
+    "gomnee_sign_article",
     "gomnee_start_research_collection",
     "gomnee_status_research_collection",
     "gomnee_submit_article_proposal",

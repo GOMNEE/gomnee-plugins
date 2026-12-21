@@ -19,9 +19,10 @@ the brief to write. Follow that text when it differs from this page.
 
 Fix a blocker in a new revision, naming the exact words from each finding's
 `locations`. Where a barrier allows a waiver, only the person waives it, with
-their reason, when they sign in Gomnee. Never sign, waive or write a waiver
-reason for them. The owner's automatic approval approves only a draft nothing
-blocks.
+their reason, when they sign in Gomnee. Sign for the person only when they ask
+you to in this conversation, with `gomnee_sign_article`, and only a draft
+nothing blocks. Never waive or write a waiver reason for them. The owner's
+automatic approval approves only a draft nothing blocks.
 
 ## What is advice
 
